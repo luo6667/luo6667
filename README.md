@@ -20,7 +20,7 @@
 | Repository | ⭐ Stars | Contribution | PR | Status |
 | --- | ---: | --- | --- | --- |
 | [sharevb/it-tools](https://github.com/sharevb/it-tools) | [1,871](https://github.com/sharevb/it-tools/stargazers) | Decode escaped quotes in CSV fields. | [#611](https://github.com/sharevb/it-tools/pull/611) | ![Merged](assets/merged.svg) |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [15,781](https://github.com/Ray-lea/Argus/stargazers) | Fix premature Markdown code block detection. | [#317](https://github.com/Ray-lea/Argus/pull/317) | ![Merged](assets/merged.svg) |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [15,782](https://github.com/Ray-lea/Argus/stargazers) | Fix premature Markdown code block detection. | [#317](https://github.com/Ray-lea/Argus/pull/317) | ![Merged](assets/merged.svg) |
 <!-- merged:end -->
 
 ![](assets/wave.svg)
