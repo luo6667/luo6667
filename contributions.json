@@ -1,0 +1,7 @@
+{
+  "priority": [],
+  "descriptions": {
+    "sharevb/it-tools#611": "Decode escaped quotes in CSV fields.",
+    "Ray-lea/Argus#317": "Fix premature Markdown code block detection."
+  }
+}

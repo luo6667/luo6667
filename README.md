@@ -1,0 +1,26 @@
+![Fantasy — Frontend Developer → Full-Stack Developer](assets/fantasy.svg)
+
+![](assets/divider.svg)
+
+| Tech Stack | Technologies |
+| --- | --- |
+| **Frontend** | ![JavaScript](assets/javascript.svg) ![TypeScript](assets/typescript.svg) ![Vue.js](assets/vue.js.svg) ![React](assets/react.svg) ![Next.js](assets/next.js.svg) ![Nuxt.js](assets/nuxt.js.svg) ![uni-app](assets/uni-app.svg) |
+| **Backend** | ![Go](assets/go.svg) ![Gin](assets/gin.svg) ![GORM](assets/gorm.svg) ![Node.js](assets/node.js.svg) ![Express](assets/express.svg) |
+| **Databases** | ![MySQL](assets/mysql.svg) ![Redis](assets/redis.svg) ![MongoDB](assets/mongodb.svg) ![PostgreSQL](assets/postgresql.svg) |
+| **Tooling** | ![Vite](assets/vite.svg) ![Webpack](assets/webpack.svg) ![CI/CD](assets/ci-cd.svg) ![Docker](assets/docker.svg) |
+
+## Featured Projects
+
+- **[Fantasy Blog](https://github.com/luo6667/Fantasy-Blog)** — A personal blog built with Next.js, Go, and MySQL.
+- **[InsightScope](https://github.com/luo6667/InsightScope-vue3)** — Analyze feedback, spot trends, and track issues.
+
+## Open Source Contributions
+
+<!-- merged:start -->
+| Repository | ⭐ Stars | Contribution | PR | Status |
+| --- | ---: | --- | --- | --- |
+| [sharevb/it-tools](https://github.com/sharevb/it-tools) | [1,871](https://github.com/sharevb/it-tools/stargazers) | Decode escaped quotes in CSV fields. | [#611](https://github.com/sharevb/it-tools/pull/611) | ![Merged](assets/merged.svg) |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [15,781](https://github.com/Ray-lea/Argus/stargazers) | Fix premature Markdown code block detection. | [#317](https://github.com/Ray-lea/Argus/pull/317) | ![Merged](assets/merged.svg) |
+<!-- merged:end -->
+
+![](assets/wave.svg)

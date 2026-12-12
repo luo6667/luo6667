@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="100" viewBox="0 0 600 100">
+<title>Fantasy — Frontend Developer → Full-Stack Developer</title>
+<style>
+.sub{fill:#34435e}
+@media(prefers-color-scheme:dark){.sub{fill:#c9d6eb}}
+#ink{transform-box:fill-box;animation:shine 5s ease-in-out infinite alternate}
+@keyframes shine{from{transform:translateX(-24%)}to{transform:translateX(24%)}}
+#reveal{animation:type 3.28s steps(41,end) both}
+#cursor{animation:type 3.28s steps(41,end) both,blink 1.15s step-end infinite}
+@keyframes type{from{transform:translateX(-492px)}to{transform:translateX(0)}}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){#ink,#cursor,#reveal{animation:none}#cursor{display:none}}
+</style>
+<defs>
+<linearGradient id="blue"><stop stop-color="#278bff"/><stop offset=".25" stop-color="#3d9aff"/><stop offset=".47" stop-color="#9959f1"/><stop offset=".6" stop-color="#659cff"/><stop offset=".78" stop-color="#955bf5"/><stop offset="1" stop-color="#3979fa"/></linearGradient>
+<clipPath id="title"><text x="0" y="46" font-family="Segoe UI,Arial,sans-serif" font-weight="800" font-size="52" letter-spacing="-2">Fantasy</text></clipPath>
+<clipPath id="line"><rect id="reveal" y="61" width="492" height="38"/></clipPath>
+</defs>
+<g clip-path="url(#title)"><rect id="ink" x="-112" width="432" height="61" fill="url(#blue)"/></g>
+<text clip-path="url(#line)" class="sub" y="86" font-family="Consolas,monospace" font-size="20" textLength="492" lengthAdjust="spacingAndGlyphs">Frontend Developer → Full-Stack Developer</text>
+<rect id="cursor" x="494" y="67" width="2.5" height="23" fill="#728afa"/>
+</svg>

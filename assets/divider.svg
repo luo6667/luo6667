@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="10" viewBox="0 0 1000 10">
+<style>@keyframes slide{from{transform:translateX(-240px)}to{transform:translateX(1000px)}}@media(prefers-reduced-motion:no-preference){#light{animation:slide 8s linear infinite}}</style>
+<linearGradient id="g"><stop stop-color="#399bff" stop-opacity="0"/><stop offset=".65" stop-color="#599cff"/><stop offset="1" stop-color="#9765ff" stop-opacity="0"/></linearGradient>
+<path d="M0 5H1000" stroke="#8594ac" stroke-opacity=".32"/>
+<rect id="light" width="240" height="2" y="4" fill="url(#g)"/></svg>

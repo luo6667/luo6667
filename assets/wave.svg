@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="72" viewBox="0 0 1000 72">
+<style>@keyframes flow{to{transform:translateX(-1000px)}}@media(prefers-reduced-motion:no-preference){path{animation:flow 22s linear infinite}path+path{animation:flow 16s linear infinite reverse}}</style>
+<path fill="#8957ed" opacity=".17" d="M0 36q125-44 250 0t250 0t250 0t250 0t250 0t250 0t250 0t250 0V72H0Z"/>
+<path fill="#338cff" opacity=".22" d="M0 45q250 45 500 0t500 0t500 0t500 0V72H0Z"/></svg>
