@@ -14,10 +14,10 @@
 <!-- merged:start -->
 | Repository | ⭐ Stars | Contribution | PR | Status |
 | --- | ---: | --- | --- | --- |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | [86,402](https://github.com/bytedance/deer-flow/stargazers) | Support UTF-8 plans with a BOM in PPT generation. | [#9131](https://github.com/bytedance/deer-flow/pull/9131) | ![Merged](assets/merged.svg) |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [16,233](https://github.com/Ray-lea/Argus/stargazers) | Fix premature Markdown code block detection. | [#317](https://github.com/Ray-lea/Argus/pull/317) | ![Merged](assets/merged.svg) |
-| [tidain/YunX-Desktop](https://github.com/tidain/YunX-Desktop) | [9,679](https://github.com/tidain/YunX-Desktop/stargazers) | Report the full resource size for partial responses. | [#157](https://github.com/tidain/YunX-Desktop/pull/157) | ![Merged](assets/merged.svg) |
-| [sharevb/it-tools](https://github.com/sharevb/it-tools) | [1,872](https://github.com/sharevb/it-tools/stargazers) | Decode escaped quotes in CSV fields. | [#611](https://github.com/sharevb/it-tools/pull/611) | ![Merged](assets/merged.svg) |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | [86,404](https://github.com/bytedance/deer-flow/stargazers) | Support UTF-8 plans with a BOM in PPT generation. | [#9131](https://github.com/bytedance/deer-flow/pull/9131) | ![Merged](assets/merged.svg) |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [17,325](https://github.com/Ray-lea/Argus/stargazers) | Fix premature Markdown code block detection. | [#317](https://github.com/Ray-lea/Argus/pull/317) | ![Merged](assets/merged.svg) |
+| [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck) | [14,259](https://github.com/itsfatduck/optimizerDuck/stargazers) | chore(deps): update microsoft.extensions to 11.0.1 to fix restore | [#127](https://github.com/itsfatduck/optimizerDuck/pull/127) | ![Merged](assets/merged.svg) |
+| [webpro-nl/knip](https://github.com/webpro-nl/knip) | [12,838](https://github.com/webpro-nl/knip/stargazers) | Read snapshotEnvironment from Vitest config | [#2595](https://github.com/webpro-nl/knip/pull/2595) | ![Merged](assets/merged.svg) |
 <!-- merged:end -->
 
 ![](assets/wave.svg)
