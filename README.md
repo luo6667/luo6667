@@ -9,11 +9,6 @@
 | **Databases** | ![MySQL](assets/mysql.svg) ![Redis](assets/redis.svg) ![MongoDB](assets/mongodb.svg) ![PostgreSQL](assets/postgresql.svg) |
 | **Tooling** | ![Vite](assets/vite.svg) ![Webpack](assets/webpack.svg) ![CI/CD](assets/ci-cd.svg) ![Docker](assets/docker.svg) |
 
-## Featured Projects
-
-- **[Fantasy Blog](https://github.com/luo6667/Fantasy-Blog)** — A personal blog built with Next.js, Go, and MySQL.
-- **[InsightScope](https://github.com/luo6667/InsightScope-vue3)** — Analyze feedback, spot trends, and track issues.
-
 ## Open Source Contributions
 
 <!-- merged:start -->
