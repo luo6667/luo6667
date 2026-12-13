@@ -14,9 +14,10 @@
 <!-- merged:start -->
 | Repository | ⭐ Stars | Contribution | PR | Status |
 | --- | ---: | --- | --- | --- |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [16,067](https://github.com/Ray-lea/Argus/stargazers) | Fix premature Markdown code block detection. | [#317](https://github.com/Ray-lea/Argus/pull/317) | ![Merged](assets/merged.svg) |
-| [tidain/YunX-Desktop](https://github.com/tidain/YunX-Desktop) | [9,673](https://github.com/tidain/YunX-Desktop/stargazers) | Report the full resource size for partial responses. | [#157](https://github.com/tidain/YunX-Desktop/pull/157) | ![Merged](assets/merged.svg) |
-| [sharevb/it-tools](https://github.com/sharevb/it-tools) | [1,871](https://github.com/sharevb/it-tools/stargazers) | Decode escaped quotes in CSV fields. | [#611](https://github.com/sharevb/it-tools/pull/611) | ![Merged](assets/merged.svg) |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | [86,402](https://github.com/bytedance/deer-flow/stargazers) | Support UTF-8 plans with a BOM in PPT generation. | [#9131](https://github.com/bytedance/deer-flow/pull/9131) | ![Merged](assets/merged.svg) |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [16,231](https://github.com/Ray-lea/Argus/stargazers) | Fix premature Markdown code block detection. | [#317](https://github.com/Ray-lea/Argus/pull/317) | ![Merged](assets/merged.svg) |
+| [tidain/YunX-Desktop](https://github.com/tidain/YunX-Desktop) | [9,679](https://github.com/tidain/YunX-Desktop/stargazers) | Report the full resource size for partial responses. | [#157](https://github.com/tidain/YunX-Desktop/pull/157) | ![Merged](assets/merged.svg) |
+| [sharevb/it-tools](https://github.com/sharevb/it-tools) | [1,872](https://github.com/sharevb/it-tools/stargazers) | Decode escaped quotes in CSV fields. | [#611](https://github.com/sharevb/it-tools/pull/611) | ![Merged](assets/merged.svg) |
 <!-- merged:end -->
 
 ![](assets/wave.svg)
