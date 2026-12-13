@@ -1,6 +1,7 @@
 {
   "priority": [],
   "descriptions": {
+    "tidain/YunX-Desktop#157": "Report the full resource size for partial responses.",
     "sharevb/it-tools#611": "Decode escaped quotes in CSV fields.",
     "Ray-lea/Argus#317": "Fix premature Markdown code block detection."
   }

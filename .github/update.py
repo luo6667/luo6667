@@ -47,9 +47,12 @@ def select(items, priority):
         key = repo.lower()
         if key not in latest or merged > latest[key][0]:
             latest[key] = (merged, repo, number, item["title"])
-    ranked = sorted(latest, key=lambda k: latest[k][0], reverse=True)
+    stars = {k: star_count(row[1]) for k, row in latest.items()}
+    ranked = sorted(latest, key=lambda k: (stars[k], latest[k][0]), reverse=True)
     order = list(dict.fromkeys([r.lower() for r in priority] + ranked))
-    return [latest[k] for k in order if k in latest][:4]
+    chosen = [k for k in order if k in latest][:4]
+    chosen.sort(key=lambda k: (stars[k], latest[k][0]), reverse=True)
+    return [(*latest[k], stars[k]) for k in chosen]
 
 
 def star_count(repo):
@@ -61,12 +64,12 @@ def update(items):
     config = json.loads((ROOT / "contributions.json").read_text(encoding="utf-8-sig"))
     rows = select(items, config["priority"])
     lines = ["| Repository | ⭐ Stars | Contribution | PR | Status |", "| --- | ---: | --- | --- | --- |"]
-    for _, repo, number, title in rows:
+    for _, repo, number, title, count in rows:
         url = "https://github.com/" + repo
         desc = config["descriptions"].get(f"{repo}#{number}", title)
         desc = " ".join(desc.split())
         desc = re.sub(r"([\\|`*_<>&\[\]~])", r"\\\1", desc)
-        stars = f"[{star_count(repo):,}]({url}/stargazers)"
+        stars = f"[{count:,}]({url}/stargazers)"
         lines.append(f"| [{repo}]({url}) | {stars} | {desc} | [#{number}]({url}/pull/{number}) | ![Merged](assets/merged.svg) |")
     path = ROOT / "README.md"
     old = path.read_text(encoding="utf-8-sig")
