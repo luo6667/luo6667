@@ -14,10 +14,10 @@
 <!-- merged:start -->
 | Repository | ⭐ Stars | Contribution | PR | Status |
 | --- | ---: | --- | --- | --- |
-| [morluto/rea](https://github.com/morluto/rea) | [516,080](https://github.com/morluto/rea/stargazers) | fix(website): follow encoded home navigation targets at the bottom of the page | [#22074](https://github.com/morluto/rea/pull/22074) | ![Merged](assets/merged.svg) |
-| [stablyai/orca](https://github.com/stablyai/orca) | [223,976](https://github.com/stablyai/orca/stargazers) | fix(antigravity): clean up MCP servers after silent Windows quota checks | [#71002](https://github.com/stablyai/orca/pull/71002) | ![Merged](assets/merged.svg) |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | [87,574](https://github.com/bytedance/deer-flow/stargazers) | Support UTF-8 plans with a BOM in PPT generation. | [#9131](https://github.com/bytedance/deer-flow/pull/9131) | ![Merged](assets/merged.svg) |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [44,212](https://github.com/Ray-lea/Argus/stargazers) | Fix premature Markdown code block detection. | [#317](https://github.com/Ray-lea/Argus/pull/317) | ![Merged](assets/merged.svg) |
+| [morluto/rea](https://github.com/morluto/rea) | [517,554](https://github.com/morluto/rea/stargazers) | fix(website): follow encoded home navigation targets at the bottom of the page | [#22074](https://github.com/morluto/rea/pull/22074) | ![Merged](assets/merged.svg) |
+| [stablyai/orca](https://github.com/stablyai/orca) | [226,832](https://github.com/stablyai/orca/stargazers) | fix(antigravity): clean up MCP servers after silent Windows quota checks | [#71002](https://github.com/stablyai/orca/pull/71002) | ![Merged](assets/merged.svg) |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | [87,928](https://github.com/bytedance/deer-flow/stargazers) | Support UTF-8 plans with a BOM in PPT generation. | [#9131](https://github.com/bytedance/deer-flow/pull/9131) | ![Merged](assets/merged.svg) |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [45,705](https://github.com/Ray-lea/Argus/stargazers) | Fix premature Markdown code block detection. | [#317](https://github.com/Ray-lea/Argus/pull/317) | ![Merged](assets/merged.svg) |
 <!-- merged:end -->
 
 ![](assets/wave.svg)
